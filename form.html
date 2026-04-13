@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+<form>
+<fieldset>
+<legend>Form Data Diri</legend>
+
+Nama: <input type="text"><br><br>
+Email: <input type="text"><br><br>
+Password: <input type="password"><br><br>
+
+Jenis Kelamin:
+<input type="radio" name="jk"> Laki-laki
+<input type="radio" name="jk"> Perempuan
+<br><br>
+
+Hobi:
+<input type="checkbox"> Musik
+<input type="checkbox"> Motoran
+<input type="checkbox"> Gambar
+<br><br>
+
+Kota:
+<input list="kota" placeholder="Pilih atau ketik kota">
+
+<datalist id="kota">
+<option value="Jakarta">
+<option value="Bandung">
+<option value="Surabaya">
+<option value="Medan">
+<option value="Makassar">
+<option value="Yogyakarta">
+</datalist>
+
+<br><br>
+<textarea placeholder="Tulis sesuatu..."></textarea>
+<br><br>
+
+<input type="submit" value="Kirim">
+
+</fieldset>
+</form>
+
+<button class="back"><a href="index.html">Home</a></button>
+
+</body>
+</html>

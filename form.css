@@ -1,0 +1,12 @@
+body {
+    background-color: #1e293b;
+    color: white;
+    font-family: Arial;
+}
+
+.back {
+    margin-top: 10px;
+    background: #ffd900;
+    border: none;
+    padding: 10px;
+}
